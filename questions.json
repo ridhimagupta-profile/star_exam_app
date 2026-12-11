@@ -1,0 +1,1652 @@
+[
+  {
+    "id": 1,
+    "text": "Which of the following languages is also known as Glue language?",
+    "options": [
+      "C",
+      "C++",
+      "Python",
+      "Assembly"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 2,
+    "text": "Why is the debugging easier in the Python programming language?",
+    "options": [
+      "No segmentation fault is caused by an error.",
+      "Segmentation fault is caused by an error.",
+      "It has a fast compiler.",
+      "It has a fast processor."
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 3,
+    "text": "Which of the following is not an advantage of Python Programming language?",
+    "options": [
+      "Python has a clearly defined syntax.",
+      "In the interactive mode, Python has proven to be quite useful.",
+      "Python has its own Integrated Development Environment called IDLE.",
+      "Python requires more testing time when applications are executed."
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 4,
+    "text": "Who is referred to as the Father of the Python programming language?",
+    "options": [
+      "Tim Berners Lee",
+      "Charles Babbage",
+      "Guido van Rossum",
+      "Ada Lovelace"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 5,
+    "text": "This version of the Python, released in 2000, had new features to support memory management and Unicode. Memory management was done with the help of a cycle-detecting garbage collector in this version. Identify the version of the Python.",
+    "options": [
+      "Python 3.0",
+      "Python 2.0",
+      "Python 3.6.1",
+      "Python 2.6"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 6,
+    "text": "Python has pseudocode nature, which means that reading code in Python is like interacting with the system in plain English language. Identify the feature that is discussed here.",
+    "options": [
+      "Open Source",
+      "High-level Programming Language",
+      "Portable",
+      "Simple"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 7,
+    "text": "Python can be executed on\ndifferent platforms without making any changes in the content. Identify this feature of the Python programming language.",
+    "options": [
+      "Portable",
+      "Simple",
+      "Object-Oriented",
+      "Interpreted"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 8,
+    "text": "In this approach, the functions and the data of a program are wrapped in a unit. Name the approach.",
+    "options": [
+      "Procedure-Oriented",
+      "Function-Oriented",
+      "Object-Oriented",
+      "Class-Oriented"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 9,
+    "text": "In the Python programming language, first the source code is compiled to the bytecode; then it is forwarded to the                  for execution that runs the scripts by iterating through the bytecode instructions, one by one, to perform operations.",
+    "options": [
+      "Java Virtual Machine",
+      "Python Virtual Machine",
+      "Assembler",
+      "Interpreter"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 10,
+    "text": "A programmer wants to save the Python file. Which of the following extensions should he/she use?",
+    "options": [
+      ".python",
+      ".pyt",
+      ".py",
+      ".class"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 11,
+    "text": "It is a Python flavour with which you can generate a standalone binary executables from the Python programs. Identify it.",
+    "options": [
+      "Class",
+      "Information",
+      "Data",
+      "Frozen binary"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 12,
+    "text": "In which drive are the Python folders installed by default?",
+    "options": [
+      "C:",
+      "D:",
+      "E:",
+      "G:"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 13,
+    "text": "Once the Python command is executed, the Python interpreter returns the Python statement to a command prompt, which indicates that the interpreter is ready for the next command. Identify the sign of the Python command prompt.",
+    "options": [
+      ">>",
+      ">>>",
+      "<<",
+      "<<<"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 14,
+    "text": "Which of the following is not a part of Python IDLE?",
+    "options": [
+      "Code editor",
+      "Built-in automation tools",
+      "Debugger",
+      "Color Swatch"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 15,
+    "text": "What of the following is the reason for using the Python IDLE?",
+    "options": [
+      "Not possible to constantly open and close the Python\ninterpreter to write a piece of code",
+      "To ensure\nthe reusability of the code by keeping a copy of the code",
+      "To run a code several times for the required purposes",
+      "All of the above"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 16,
+    "text": "It has the Python shell window (interactive interpreter) with colouring feature of error message, input and output on the screen. It also supports multi-window text editor. Identify It.",
+    "options": [
+      "Interpreter",
+      "Debugger",
+      "Python IDLE",
+      "Compiler"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 17,
+    "text": "Which of the following is not a rich Python IDLE?",
+    "options": [
+      "PyCharm",
+      "IntelliJ IDEA",
+      "PyDev",
+      "Emacs"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 18,
+    "text": "A programmer wants to add a short description of the task done by a piece of code which tells the functionality of the code or statement. What should be used by him/her?",
+    "options": [
+      "Comment",
+      "Variable",
+      "Keyword",
+      "Dictionaries"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 19,
+    "text": "An application, developed in the Python programming language, is used in an organisation to manage the data of employees' details, such as salaries of employees, number of\nemployees, login hours of employees, etc. Which of the following data types must be used in this case?",
+    "options": [
+      "Character",
+      "String",
+      "Numeric",
+      "Boolean"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 20,
+    "text": "A literal is a notation for representing a               value of a built-in data type.",
+    "options": [
+      "variable",
+      "array",
+      "boolean",
+      "constant"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 21,
+    "text": "Which of the following numbers consists of real and imaginary parts?",
+    "options": [
+      "float",
+      "complex",
+      "integer",
+      "string"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 22,
+    "text": "A programmer wants to obtain a value of an expression either in True or False. Which of the following data types must be used by him/her?",
+    "options": [
+      "Boolean",
+      "Number",
+      "Compound",
+      "String"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 23,
+    "text": "This is an ordered sequence of items, which is a collection of randomly typed objects with no fixed size and type. Identify It.",
+    "options": [
+      "String",
+      "List",
+      "Number",
+      "Float"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 24,
+    "text": "What is the basic difference between a list and a tuple?",
+    "options": [
+      "Tuples are immutable, while lists are mutable.",
+      "Both are immutable.",
+      "Both are mutable.",
+      "Lists are immutable, while tuples are mutable."
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 25,
+    "text": "Write the output of the following:                                               >>>New_tuple = (450, 'Program', 11.2, 13) \n>>>print(New_tuple[2:])",
+    "options": [
+      "(450, 'Program', 11.2, 13)",
+      "('Program', 11.2, 13)",
+      "(450, 'Program')",
+      "(11.2, 13)"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 26,
+    "text": "Which of the following data types has a key-value pair?",
+    "options": [
+      "Tuple",
+      "List",
+      "Dictionary",
+      "Boolean"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 27,
+    "text": "Which of the following is not a rule while naming an identifier in the Python programming language?",
+    "options": [
+      "Identifiers can be named by using a combination of letters.",
+      "An identifier should start with a number.",
+      "Keywords should not be used as the name of an identifier.",
+      "Identifiers can be of any length."
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 28,
+    "text": "This refers to a specific location in the memory, where a certain value or data is stored and is assigned a unique name. Identify it.",
+    "options": [
+      "Keyword",
+      "Constant",
+      "Variable",
+      "Data type"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 29,
+    "text": "You created a program where you want to use a constant value. You need to represent this constant value with integer data type. What should be used?",
+    "options": [
+      "Literal",
+      "variable",
+      "Keyword",
+      "List"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 30,
+    "text": "A programmer types a line as:                                                     >>>printf(\"Python Programming Language\")                                           When this line of code is executed, an error is encountered. Find the correct syntax to display the output.",
+    "options": [
+      "Print(\"Python Programming Language\")",
+      "print(Python Programming Language)",
+      "printing(\"Python Programming Language\")",
+      "print(\"Python Programming Language\")"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 31,
+    "text": "Which of the following are used as place holders to fit in the variables or strings while formatting an output?",
+    "options": [
+      "Square brackets",
+      "Curly braces",
+      "Round brackets",
+      "Inverted commas"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 32,
+    "text": "A programmer wants to take input from the user, or programs need to read keyboard inputs given by the user. Which function must be used?",
+    "options": [
+      "print()",
+      "input()",
+      "read()",
+      "write()"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 33,
+    "text": "It refers to a storage, such as hard disk rom, where you can store data and which can be identified by a unique name. What is it?",
+    "options": [
+      "Function",
+      "Method",
+      "Class",
+      "File"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 34,
+    "text": "If a programmer wants to open a file for both reading and writing in binary format, and overwrites the existing file. Which of the following modes must be used?",
+    "options": [
+      "wb",
+      "ab",
+      "wb+",
+      "rb+"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 35,
+    "text": "A programmer wants to close an opened file. Identify the correct syntax for closing the file in Python.",
+    "options": [
+      "fileobject.close()",
+      "close()",
+      "fileclose()",
+      "close.fileobjcet()"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 36,
+    "text": "A programmer wants to print two different strings in a line, but he/she wants to replace the default separator with ‘&’. Which attribute of the print() function will be used?",
+    "options": [
+      "end",
+      "sep",
+      "file",
+      "flush"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 37,
+    "text": "A programmer wants to make sure that no buffering is performed when the file opens. What value must be set for the buffer attribute in the open() function?",
+    "options": [
+      "complex",
+      "negative",
+      "positive",
+      "zero"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 38,
+    "text": "are the special symbols, which carry out the arithmetic or logical computations on the operands and generate an output.",
+    "options": [
+      "Keyword",
+      "Variable",
+      "Operators",
+      "Literals"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 39,
+    "text": "Write the output of the following:                                                                                              >>>Str1=\"Information\"\n>>>Str2=\"Science\"                                                                                   >>>Result = Str1 + Str2                                                                                   >>>print(Result)",
+    "options": [
+      "Information Science",
+      "InformationScience",
+      "\"Information Science\"",
+      "\"Information\" \"Science\""
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 40,
+    "text": "If a programmer wants to check that a value or\na variable is a member of a sequence, then which operator should he/she prefer?",
+    "options": [
+      "Membership",
+      "Logical",
+      "Assignment",
+      "Bitwise"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 41,
+    "text": "What will be the output of the following?                                     >>>New_string=\"Python is a  programming language.\"                                                      >>>'High-level' not in New_string",
+    "options": [
+      "NO",
+      "YES",
+      "False",
+      "True"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 42,
+    "text": "For calculating the area of a cube, which symbol must be used?",
+    "options": [
+      "!",
+      "*",
+      "^",
+      "$"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 43,
+    "text": "Calculate the value of the following code snippet:                         >>>a=10                                                                                                              >>>b=7                                                                                                                                                        >>>c=3                                                                          >>>print(a*b//c)",
+    "options": [
+      "23",
+      "23.3",
+      "20",
+      "24"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 44,
+    "text": "A programmer has assigned the values 2, 3 and 5 to a, b and c, respectively. To change the value of a and c to 6 and b to 8, what will be the correct syntax?",
+    "options": [
+      "a=c=+5, b=8",
+      "a=c=6,b=8",
+      "a=6,b=8",
+      "a=c+,b=8"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 45,
+    "text": "The                       flow statements break the flow of\na program by including decision making, looping and branching statements.",
+    "options": [
+      "Control",
+      "Correct",
+      "True",
+      "Logical"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 46,
+    "text": "A programmer needs to check multiple statements for ‘True’ condition. If any of the statements is ‘True’, it executes\nthe associated block of code. Which of the following control statements must be used by him/her?",
+    "options": [
+      "if",
+      "if-else",
+      "if-else-if",
+      "if-elif-else"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 47,
+    "text": "Which of the following looping functions is used to iterate over a block of code only when the test expression (condition) is true?",
+    "options": [
+      "for",
+      "if-else",
+      "if",
+      "while"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 48,
+    "text": "Which of the following statements is used to terminate the loop?",
+    "options": [
+      "continue",
+      "break",
+      "for",
+      "while"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 49,
+    "text": "A programmer wants to display the result as the addition of five numbers entered by him without exiting the loop. Which of the following must be used by him or her?",
+    "options": [
+      "break",
+      "continue",
+      "pass",
+      "while-else"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 50,
+    "text": "A programmer wants to check whether the marks entered are greater than 33 or less than 33. If they are greater than or equal to 33, the student has passed the examination, else he/she has failed. Which of the following statements must be used by the programmer?",
+    "options": [
+      "for",
+      "break",
+      "while-else",
+      "continue"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 51,
+    "text": "A programmer wants to iterate a range of numbers. Which statement must be used in this case?",
+    "options": [
+      "continue",
+      "if-else",
+      "while",
+      "for"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 52,
+    "text": "A               is a sequential collection of characters that are simply unit symbols.",
+    "options": [
+      "string",
+      "number",
+      "float",
+      "decimal"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 53,
+    "text": "Write the output of the following  code:                                         >>>New_String='Python'                                                                         >>>print(New_String[-4])",
+    "options": [
+      "Pyth",
+      "thon",
+      "h",
+      "t"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 54,
+    "text": "Write the output of the following  code:                                         >>>New_String='Python'                                                                         >>>print(New_String[2:4])",
+    "options": [
+      "th",
+      "yth",
+      "Pyth",
+      "Python"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 55,
+    "text": "Which of the following methods returns a string defined with the given length and breadth attributes?",
+    "options": [
+      "capitalize()",
+      "center(width, fillchar)",
+      "count(str, beg=0, end=len(string))",
+      "expandtabs(tabsize=8)"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 56,
+    "text": "A programmer wants to join or merge two strings in sequence\nwith the separator string. Name the function that must be used by him/her.",
+    "options": [
+      "merge()",
+      "len(string)",
+      "maketrans()",
+      "join()"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 57,
+    "text": "Write the output of the following code:                                >>> Str=\"High-level programming language  is {0}\"      >>>print(Str.format('Python'))",
+    "options": [
+      "High-level programming language  is Python",
+      "High-level programming language  is {0}",
+      "\"High-level programming language  is Python\"",
+      "High-level programming language  is 'Python'"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 58,
+    "text": "Which of the following operators is used to concatenate strings?",
+    "options": [
+      "\"#\"",
+      "\"&\"",
+      "\"+\"",
+      "\"*\""
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 59,
+    "text": "function splits the argument passed using str.split() and then capitalises each word using str.capitalize().",
+    "options": [
+      "String.capitailizeSplit()",
+      "String.capwords()",
+      "String.maketrans()",
+      "safe_substitute()mapping[, **kws]"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 60,
+    "text": "You want to write a code in such a way that there are no whitespaces in the entered string. Which of the following methods is best suited to do so?",
+    "options": [
+      "swapcase()",
+      "title()",
+      "strip([chars])",
+      "rtrip()"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 61,
+    "text": "While writing a program, you assigned a=\"Pzthon\". Now, you want to replace z with y.  Which of the following commands should you use?",
+    "options": [
+      "a.replace('z','y')",
+      "a.replace('y')",
+      "a.replace(z)",
+      "a.change('z','y')"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 62,
+    "text": "An                is a collection of homogenous values that can be used to implement other data structures, such as stacks, linked lists and queues.",
+    "options": [
+      "operator",
+      "keyword",
+      "array",
+      "dictionary"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 63,
+    "text": "A programmer wants to store the names of 50 students. Which of the following data structures should be used by him/her?",
+    "options": [
+      "Operators",
+      "Constants",
+      "Literals",
+      "Arrays"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 64,
+    "text": "The syntax to declare an array is_______________________________________________.",
+    "options": [
+      "array[typecode]",
+      "arrayIdentifierName = array(typecode, [Initializers])",
+      "arrayIdentifierName = array[Initializers]",
+      "arrayIdentifierName = declarearray(typecode, [Initializers])"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 65,
+    "text": "A programmer wants to use an array data structure in a Python program. Which of the following statements must be written at the top of the program?",
+    "options": [
+      "import array *",
+      "import array",
+      "from array import *",
+      "from Python array import *"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 66,
+    "text": "Which of the following looping structures is used to perform operations on arrays in the Python programming language?",
+    "options": [
+      "if",
+      "if-else",
+      "while-else",
+      "for"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 67,
+    "text": "What does 'i' represent in the following line of code?                                                >>>new_array = array('i', [63, 559, 665, 1206])",
+    "options": [
+      "It represents a Unicode character of size 2 bytes.",
+      "It represents a signed integer of size 2 bytes.",
+      "It represents an unsigned integer of size 2 bytes.",
+      "It represents a Unicode character of size 4 bytes."
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 68,
+    "text": "Write the output of the following code:                                                                                                      >>>from array import *                                                                >>>new_array = array('i', [63, 559, 665, 1206])                                                                                               >>>new_array.reverse()                                                                            >>>print(new_array)",
+    "options": [
+      "[1206, 665, 559, 63]",
+      "array([1206, 665, 559, 63])",
+      "array('i', [1206, 665, 559, 63])",
+      "new_array('i', [1206, 665, 559, 63]))"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 69,
+    "text": "It is a full-fledged Python package or library, containing objects of multidimensional arrays and routines for processing these arrays. Identify it.",
+    "options": [
+      "NumPy",
+      "Metrolib",
+      "Panda",
+      "SciPy"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 70,
+    "text": "You want to transform your array into a new shape without altering the data. Which of the following functions must be used?",
+    "options": [
+      "rollaxis()",
+      "ndarray.T()",
+      "transpose()",
+      "reshape()"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 71,
+    "text": "This refers to a block of reusable code that can be used to perform one or more related tasks. Identify It.",
+    "options": [
+      "Keyword",
+      "Function",
+      "Variable",
+      "Literal"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 72,
+    "text": "function returns string in printable form.",
+    "options": [
+      "eval()",
+      "exec()",
+      "ascii()",
+      "bytearray()"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 73,
+    "text": "Which of the following is not an advantage of using function in the Python Programming language?",
+    "options": [
+      "Functions ensure code reusability.",
+      "Functions ensure code readability.",
+      "Functions restrict the easy modification of the code.",
+      "Functions make a program manageable."
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 74,
+    "text": "Which of the following functions reads an input and returns a line in the form of string?",
+    "options": [
+      "int()",
+      "len()",
+      "iter()",
+      "input()"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 75,
+    "text": "is a keyword, which indicates that the function header has started.",
+    "options": [
+      "def",
+      "var",
+      "Class",
+      "del"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 76,
+    "text": "A programmer wants to enter the explanation related to a function while writing a program. He/she can use a documentation string for the same. Identify the correct syntax for adding the documentation string.",
+    "options": [
+      "docstring",
+      "\"docstring\"",
+      "\"\"\"docstring\"\"\"",
+      "docstring"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 77,
+    "text": "A programmer wants to exit the function and go back to the place where it was called from. Which of the following functions should he/she use?",
+    "options": [
+      "start()",
+      "return ()",
+      "jump()",
+      "goto()"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 78,
+    "text": "Consider the following line of code: def add (a, b). What are a and b referred to as in this line of code?",
+    "options": [
+      "Formal parameters",
+      "Actual parameters",
+      "Default Arguments",
+      "Constant Arguments"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 79,
+    "text": "A programmer wants to create functions with multiple parameters and pass arguments to only a few of them. Which of the following arguments must be used by him/her?",
+    "options": [
+      "Default Arguments",
+      "Arbitrary Arguments",
+      "Constant Arguments",
+      "Keyword Arguments"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 80,
+    "text": "A programmer wants to create a function without any name which can take any number of arguments. Which of the following keywords is used for the same?",
+    "options": [
+      "Def",
+      "Lambda",
+      "Anonymous",
+      "Var"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 81,
+    "text": "Consider the following code snippet:                                           >>>add = 0\n>>>def addition (a, b):\n>>>add = a + b\n>>>print (\"The result is: \", add)\n>>>addition (200, 300)\n>>>print (\"The result is :\", add)                                                        Predict its output.",
+    "options": [
+      "500           0",
+      "500       500",
+      "0       0",
+      "0       500"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 82,
+    "text": "You have created a module which contains two attributes—\ncalculating cube root and calculating square root. Now, you want to import only square root. How will you do it?",
+    "options": [
+      "‘import’ statement",
+      "import…from",
+      "from…import…",
+      "from…import*"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 83,
+    "text": "A programmer has added a list of fruit names as list [‘Apple’, ‘Banana’, ‘Gauva’]. He/she wants to print the list that contains the length of each name. Write the function used for this.",
+    "options": [
+      "lambda function",
+      "Lambda + filter() + len()",
+      "Lambda + len()",
+      "Lambda + map() + len()"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 84,
+    "text": "Consider the following code snippet:                                   >>>my_list = ('Kim',2656, 31, 'John')                                        >>>print (my_list (4))                                                                                    While executing it, Python IDLE throws an error as TypeError: 'tuple' object is not callable. What is the cause of this error?",
+    "options": [
+      "List is not declared properly.",
+      "The syntax for the print(my_list(4)) is incorrect.",
+      "Use printf() function instead of print() function.",
+      "List must include minimum five elements."
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 85,
+    "text": "In Python, the index of an element may be a negative number. If the index is -1, then which element does it refer to in a list?",
+    "options": [
+      "First element",
+      "Negative element",
+      "Last element",
+      "No element"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 86,
+    "text": "This operator multiplies the given list for the specified number of times. Identify the operator.",
+    "options": [
+      "\"*\"",
+      "\"+\"",
+      "\"^\"",
+      "\"!\""
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 87,
+    "text": "A programmer wants to delete a list in a program. Which of the following keywords is used for the same?",
+    "options": [
+      "delete",
+      "close",
+      "terminate",
+      "del"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 88,
+    "text": "Consider the following list created in Python:                 my_list = [11,12,13,14,15,16,17,18].  The programmer wants to print only [13, 14, 15]. Which of the following commands must be used?",
+    "options": [
+      "List[3:5]",
+      "List[2:5]",
+      "List[2:6]",
+      "List[3:6]"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 89,
+    "text": "A programmer wants to print a list in the reverse order. Which of the following commands should he/she use?",
+    "options": [
+      "(List[-1])",
+      "(List[::-1])",
+      "(List[::])",
+      "(List[reverse])"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 90,
+    "text": "Consider the following line of code: list2 = list1[:] . Which operation is performed in this line of code?",
+    "options": [
+      "Reversing of list",
+      "Slicing of list",
+      "Appending of list",
+      "Cloning of list"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 91,
+    "text": "Consider the following code:                                                 >>>tuple1= 'John', 'Mary'                                                                               >>>tuple2=('Sam','Annie')                                                                                       >>>print(tuple1+tuple2)                                                                     What will be its output?",
+    "options": [
+      "('John', 'Mary', 'Sam', 'Annie')",
+      "John', 'Mary', ('Sam', 'Annie')",
+      "John, Mary, Sam, Annie",
+      "Error"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 92,
+    "text": "A programmer wants to convert a mutable list into an immutable tuple. Which function should he/she use?",
+    "options": [
+      "list(seq)",
+      "tuple(seq)",
+      "mutable(list)",
+      "convert(list)"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 93,
+    "text": "A programmer wants to create a list of heterogeneous datatypes that cannot be modified. Which of the following data structures must be used by him/her?",
+    "options": [
+      "list",
+      "array",
+      "dictionary",
+      "tuple"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 94,
+    "text": "A programmer uses a float value in an index number. It will lead to an error. Which of the following errors is thrown by a compiler?",
+    "options": [
+      "IndexError",
+      "FloatError",
+      "TypeError",
+      "TypoError"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 95,
+    "text": "are unordered collections of objects indexed with the help of keys. They are basically a set of key:value pairs and are implemented as hash tables.",
+    "options": [
+      "List",
+      "Tuple",
+      "Array",
+      "Dictionaries"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 96,
+    "text": "Which of the following is a correct syntax to declare dictionary data type?",
+    "options": [
+      "dictionary1 = (\"key_name\" : \"value\")",
+      "dictionary1 = {\"key_name\" : \"value\"}",
+      "dictionary1 = [\"key_name\" : \"value\"]",
+      "dictionary1 = \"key_name\" : \"value\""
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 97,
+    "text": "With the help of which keyword is it possible to create an empty dictionaty?",
+    "options": [
+      "dict()",
+      "NoValue()",
+      "Empty()",
+      "Null()"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 98,
+    "text": "A programmer wants to remove the items one-by-one in an efficient way from a dictionary. Which of the following methods must be used by him/her?",
+    "options": [
+      "pop()",
+      "remove()",
+      "removelastitem()",
+      "popitem()"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 99,
+    "text": "Which of the following is not a law associated with recursion functions?",
+    "options": [
+      "It must have a base case.",
+      "It must be in uppercase.",
+      "By changing its state, it must move towards the base case.",
+      "It must call itself recursively."
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 100,
+    "text": "You want to calculate the sum of list [0,2,4,6,8,10]. How many calls are made during the execution of its code?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 101,
+    "text": "The execution of a recursive function leads to an infinite cycle of calls if base case is not met. Which of the following errors occurs in this case?",
+    "options": [
+      "Stack overflow",
+      "TypeError",
+      "IndexError",
+      "Overflow error"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 102,
+    "text": "is a way of solving a problem in which a function calls itself one or more times, breaking down the problem into smaller subproblems.",
+    "options": [
+      "Break",
+      "Continue",
+      "Goto",
+      "Recursion"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 103,
+    "text": "Which of the following is a user-defined data type that contains certain attributes to define\nan object?",
+    "options": [
+      "Data member",
+      "Class",
+      "Method",
+      "Function"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 104,
+    "text": "This method is called first whenever a\nclass is instantiated, even if the programmer does not explicitly define this method. It is also responsible for allocating memory to each object that is created.",
+    "options": [
+      "Constructor",
+      "Class",
+      "Data Member",
+      "Object"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 105,
+    "text": "Your friend wants to declare a constructor. Which of the following syntax should he/she use?",
+    "options": [
+      "def (self, <parameter list>): \n#body of the constructor",
+      "init__(self, <parameter list>): \n#body of the constructor",
+      "def __init__(self, <parameter list>): \n#body of the constructor",
+      "def __init__(self, <parameter list>)\n#body of the constructor"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 106,
+    "text": "This method sets the value of an attribute ‘attr’ to ‘val’ in object ‘obj’. It also creates an attribute ‘attr’ with value ‘val’ if no such attribute exists. Identify the method.",
+    "options": [
+      "getattr(obj,attr)",
+      "setattr(obj,attr,val)",
+      "hasattr(obj,attr)",
+      "vars(obj)"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 107,
+    "text": "Mary wants to define a method in an Employee class. This method will include the details about all the employees working in a company.  This method must remain same for all\nthe instances and cannot modify the state of the class. Which type of method should she use?",
+    "options": [
+      "method",
+      "instance method",
+      "static class",
+      "static method"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 108,
+    "text": "Your friend wants to create a record for the car names, such as Honda, Maruti and Ford. Which of the following names depicts the name of the class correctly?",
+    "options": [
+      "Ford",
+      "Honda",
+      "Car",
+      "Maruti"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 109,
+    "text": "There are four classes in a program, viz., A, B, C and D. Class B inherits class A and class D inherits class C. Which type of inheritance is depicted here?",
+    "options": [
+      "Single",
+      "Multiple",
+      "Double",
+      "Hierarchical"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 110,
+    "text": "It is a type of inheritance in which two or more classes inherit a single base class. The derived classes can further derive their own child classes. Identify the type of the inheritance.",
+    "options": [
+      "Double",
+      "Single",
+      "Hierarchical",
+      "Multiple"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 111,
+    "text": "in Python is an algorithm that resolves the call to\nan attribute or a method at runtime.",
+    "options": [
+      "Algorithm order",
+      "Resolution",
+      "Method order",
+      "Method resolution order"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 112,
+    "text": "John has created three classes, A, B and C. The classes A and B are the base classes. The class C is a derived class that inherits methods of both base classes. Identify the type of inheritance.",
+    "options": [
+      "Hierarchical",
+      "Multiple",
+      "Double",
+      "Single"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 113,
+    "text": "Your friend has created a base class as A and a derived class as B . Identify the correct syntax to call the method of the base class Ameth() in the derived class.",
+    "options": [
+      "A.Ameth()",
+      "B.Ameth()",
+      "A().Ameth",
+      "B().Ameth"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 114,
+    "text": "Mary created two variables, x and y, with user-defined input and printed their addition. When she executed the program, she gave two strings as 'Computer' and 'Science' as input. She thought there will be an error, but she received the output as 'Computer Science'. Which concept is responsible for this output?",
+    "options": [
+      "Duck typing",
+      "Inheritance",
+      "Class",
+      "Static binding"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 115,
+    "text": "John wants to create a program that calculates square and cube of a number. He does not want to define these methods separately. Which technique must be used in this scenario?",
+    "options": [
+      "Operator overloading",
+      "Inheritance",
+      "Method overloading",
+      "Function"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 116,
+    "text": "Constructor overriding in Python is also performed using _                 method.",
+    "options": [
+      "Class",
+      "Super",
+      "Method",
+      "Function"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 117,
+    "text": "John wants to perform the concatenation of the two strings. Which of the following operators must be overloaded by him?",
+    "options": [
+      "_ _mul_ _(self, other)",
+      "_ _sub_ _(self, other)",
+      "_ _mod_ _(self, other)",
+      "_ _add_ _(self, other)"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 118,
+    "text": "Your friend has created a base class Car but has not defined any methods such as getColor() and getName() in it. The methods are defined in the derived classes, such as Ford and Honda. Which of the following is inherited by the derived classes?",
+    "options": [
+      "Abstract base class",
+      "Static base class",
+      "Main base class",
+      "Derived base class"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 119,
+    "text": "In object oriented programming,             provide a list of methods that a subclass must redefine.",
+    "options": [
+      "objects",
+      "data members",
+      "interfaces",
+      "overloading"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 120,
+    "text": "John has created a large program consisting of many classes. While creating yet another class, he realised that all the classes should have common methods. The thought of modifying all the classes seemed to be very time-consuming. Which object oriented concept will be helpful in this case?",
+    "options": [
+      "Operator overloading",
+      "An interface",
+      "An abstract class",
+      "Either B or C"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 121,
+    "text": "A method is made abstract by\nusing            decorator above the method name which ensures that this method is redefined by all the derived classes.",
+    "options": [
+      "\"@abstract\"",
+      "\"@abstractmethod\"",
+      "\"@method\"",
+      "\"@define\""
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 122,
+    "text": "A program consists of an abstract class TVSeries, deriving\nclasses GameOfThrones and Friends. The TVSeries includes a method display() . With the help of which keyword can the derived class access the abstract class method?",
+    "options": [
+      "def",
+      "access",
+      "super",
+      "base"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 123,
+    "text": "Which of the following is not a GUI-based programming module of Python?",
+    "options": [
+      "Tkinter",
+      "PyQt",
+      "JPython",
+      "NumPy"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 124,
+    "text": "A programmer wants to add some text that is used as a one line/word caption for textbox or button. Which of the following widget classes should he/she use?",
+    "options": [
+      "Entry",
+      "Label",
+      "Text",
+      "Toplevel"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 125,
+    "text": "class is used to add a container widget, which may consist of any number of panes arranged vertically or horizontally.",
+    "options": [
+      "LabelFrame",
+      "Spinbox",
+      "PanedWindow",
+      "Scrollbar"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 126,
+    "text": "Mary created a GUI that consists of several widgets. She wants to arrange these widgets at absolute positions in the root window. Which layout manager will be suitable for this purpose?",
+    "options": [
+      "Place",
+      "Grid",
+      "Pack",
+      "Absolute"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 127,
+    "text": "A text file comprises a sequence of lines which is terminated by a special character. Identify this special character.",
+    "options": [
+      "Terminate",
+      "End sequence",
+      "Line end",
+      "End of Line (EOL)"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 128,
+    "text": "mode opens a file for both appending and reading in binary format.",
+    "options": [
+      "a+",
+      "rb+",
+      "ab+",
+      "wb+"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 129,
+    "text": "Which of the following represents the newline character?",
+    "options": [
+      "/w",
+      "/t",
+      "/l",
+      "/n"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 130,
+    "text": "Martha created a file which comprised of huge amount\nof data. She added certain content at certain positions in the file three days ago. When she started working on the file again, she forgot where she left last and wanted to know the current position in the file. Which of the following methods should she use in this scenario?",
+    "options": [
+      "seek()",
+      "tell()",
+      "get()",
+      "post()"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 131,
+    "text": "If you wish to delete any directory, you must ensure to remove all the contents of the directory before deleting it. Which of the following function must be used for this?",
+    "options": [
+      "rmdir()",
+      "delete()",
+      "terminate()",
+      "close()"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 132,
+    "text": "A programmer wants to use PyMySQL module in a program, but when he/she is executing the program, a fatal error (ModuleNotFoundError) is thrown by the compiler. Which command is used to import this module?",
+    "options": [
+      "install  PyMySQL",
+      "pip PyMySQL",
+      "get PyMySQL",
+      "pip install PyMySQL"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 133,
+    "text": "A database connection in Python is created by using         the                         method of the PyMySQL module.",
+    "options": [
+      "database()",
+      "connect()",
+      "SQL()",
+      "SQLconnect()"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 134,
+    "text": "John has created a table using PyMySQL. Now, he wants to add some records to the table. Which command must be used by him?",
+    "options": [
+      "insert",
+      "table",
+      "create",
+      "add"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 135,
+    "text": "If a transaction consists of two or more tasks, these intermediate tasks must not be visible outside the scope of the transaction. Which of the following characteristics ensures this?",
+    "options": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 136,
+    "text": "Wella has created a table as Employees with three columns as Name, Address and Phone_number using PyMySQL. Now, she wants to add another column as Nationality in the table Employees. Which of the following commands must be used?",
+    "options": [
+      "Modify",
+      "Update",
+      "Create",
+      "Add"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 137,
+    "text": "Wella has created a table as Employees with three columns as Name, Address and Phone_number using PyMySQL. Now, she wants to add another column as Nationality in the table Employees. Which of the following commands must be used?",
+    "options": [
+      "Dynamic errors",
+      "Runtime errors",
+      "GUI errors",
+      "Syntax errors"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 138,
+    "text": "This exception is raised when there is no input from either the raw_input() or input() function, and the end of file is\nreached. Identify the exception.",
+    "options": [
+      "EOFError",
+      "AttributeError",
+      "AssertionError",
+      "OverflowError"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 139,
+    "text": "Joe writes a program that opens a file in read/write mode. She does not want the file to be left open in case her program throws an exception. In which block should she write the code to close the file?",
+    "options": [
+      "try",
+      "else",
+      "finally",
+      "close"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 140,
+    "text": "The regular expressions in Python can only be used after importing the             module, which provides methods and functions to deal with regular expressions.",
+    "options": [
+      "PyMySQL",
+      "RE",
+      "Expression",
+      "Pattern"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 141,
+    "text": "A programmer wants to find all the instances of a pattern in a string without overlapping. Name the function used.",
+    "options": [
+      "findall()",
+      "search()",
+      "find()",
+      "all()"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 142,
+    "text": "A programmer has typed a string as I love my country. Now, he/she wants to replace the country with India. Which of the following functions must be used by him/her?",
+    "options": [
+      "replace()",
+      "search()",
+      "find()",
+      "sub()"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 143,
+    "text": "It is a connection-oriented and reliable communication protocol, wherein a connection is needed to be established first between a pair of sockets. Identify the protocol.",
+    "options": [
+      "Transmission Control\nProtocol",
+      "User Datagram Protocol",
+      "Hypertext Transfer Protocol",
+      "File Transfer Protocol"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 144,
+    "text": "Two employees in an organisation wants to share a file over the Intranet. Which of the following protocols must be used?",
+    "options": [
+      "Hypertext Transfer Protocol",
+      "File Transfer Protocol",
+      "Transmission Control\nProtocol",
+      "Simple Messaging Transfer Protocol"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 145,
+    "text": "returns a string of the name of the\nhost where Python is currently being executing.",
+    "options": [
+      "socket.getfqdn([name])",
+      "socket.\ngethostbyname(hostname)",
+      "socket.socket(family, type)",
+      "socket.gethostname()"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 146,
+    "text": "Which of the following refers to a register used to store the address of the instruction currently being executed by the thread?",
+    "options": [
+      "Thread State",
+      "Stack Pointer",
+      "Program Counter",
+      "Thread register set"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 147,
+    "text": "A programmer is implementing a concept of multitasking by using threads in a program. He/she wants to calculate the total number of active thread objects.Name the method used by him/her.",
+    "options": [
+      "threading.activeCount()",
+      "threading.currentThread()",
+      "threading.enumerate()",
+      "threading.list()"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 148,
+    "text": "A programmer wants to implement multithreading through an object-oriented approach. Which option should he/she use to incorporate the object-oriented implementation of multithreading?",
+    "options": [
+      "Using polymorphism",
+      "Using inheritance",
+      "Using threading module",
+      "Using thread class"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": 149,
+    "text": "Your friend wants to add an idealised time format, which always has a\nconstant value expressed as 24*60*60 seconds and is\nindependent of a day or a year. The\nattributes of this constant are hour, minute, second,\nmicroseconds and tzinfo. Which of the following formats must be used in this scenario?",
+    "options": [
+      "datetime.date",
+      "datetime.tzinfo",
+      "datetime.datetime",
+      "datetime.time"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": 150,
+    "text": "function returns the current setting for\nthe weekday that starts with 0 being Monday\nand 6 being Sunday.",
+    "options": [
+      "Calendar.leapdays(y1,y2)",
+      "Calendar.firstweekday()",
+      "Calendar.monthcalendar(year,month)",
+      "Calendar.\nmonthrange(year,month)"
+    ],
+    "correct_option": 1
+  }
+]

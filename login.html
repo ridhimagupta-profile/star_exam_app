@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}Student sign in | Examination Portal{% endblock %}{% block content %}
+<section class="login-wrap"><div class="eyebrow">STUDENT ACCESS</div><h1>Sign in to your examination</h1><p class="muted">Enter the email address and password provided to you.</p>
+<form method="post" class="panel login-form"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="username" required><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required><button class="button primary full">Sign in</button></form></section>{% endblock %}
